@@ -1,4 +1,5 @@
-轻量快速的JAVA EE开发框架——light ssh
+# 轻量快速的JAVA EE开发框架## ——light ssh
+
 lightssh 是灵活的、通用的、可扩展的J2EE开源框架。大势所趋，lightssh不是非主流，它集成了Spring、Hibernate、Struts2、Shiro、Quartz、SLF4J、CXF等最棒的开源组件。同时，自身附带了实际应用中很多常用功能。
 
 功能特征
