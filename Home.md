@@ -3,7 +3,7 @@
 lightssh 是灵活的、通用的、可扩展的J2EE开源框架。大势所趋，lightssh不是非主流，它集成了Spring、Hibernate、Struts2、Shiro、Quartz、SLF4J、CXF等最棒的开源组件。同时，自身附带了实际应用中很多常用功能。
 
 功能特征
-* 安全 安全框架选用了Shiro，基于表单认证扩展实现了验证码。并集成实现了单点登录。
+* 安全 安全框架选用了Shiro，基于表单认证扩展实现了验证码。并集成实现了单点登录。 [在Web项目中应用Apache Shiro](http://www.ibm.com/developerworks/cn/java/j-lo-shiro/)
 * 日志 从Log4J改为SLF4J，因实际应用中Log4J存在一些问题。数据库日志选用log4jdbc-remix，可打印出异常SQL语句。对Action、SQL执行超时进行了日志输出。
 * 持久化 目前主要实现基于关系数据库的存储，使用JPA注解，选用Hibernate实现。选用JPA，还可以选用OpenJPA、TopLink?等实现。
 * 事务 Spring申明式配置，只需要规范业务实现类命令即可实现。
